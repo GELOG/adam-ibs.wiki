@@ -1,4 +1,5 @@
-# PLink File Formats
+# MGL804 File Formats
+Describes the file format implemented in Scala for the MGL804 course.
 
 ## 1. Genotype & Variant formats
 TODO
