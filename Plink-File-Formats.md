@@ -21,6 +21,8 @@
 ## 4. IBS clustering formats
 - An _IBS Clustering Analysis_ generates 4 [cluster files](http://pngu.mgh.harvard.edu/~purcell/plink/data.shtml#clst), hereafter referenced as `Cluster 0`, `Cluster 1`, `Cluster 2`, `Cluster 3`. In some cases, an `HH` file is also created.
 
+**_TODO: diagramme à compléter par l'équipe de MGL804_**
+
 ![Cluster Class Diagram](http://yuml.me/diagram/plain;dir:TB/class/[Cluster 0], [Cluster 1], [Cluster 2], [Cluster 3], [HH])
 
 
@@ -30,10 +32,19 @@
   - `--matrix` generates a `MIBS` file.
   - `--distance-matrix` generates a `MDIST` file.
 
+**_TODO: diagramme à compléter par l'équipe de MGL804_**
+
 ![MDS Class Diagram](http://yuml.me/diagram/plain;dir:TB/class/[MDS], [MIBS], [MDIST])
 
 
 ## 6. IBS Clustering outliers format
 -  An [_Outlier detection analysis_](http://pngu.mgh.harvard.edu/~purcell/plink/strat.shtml#outlier) is performed with the `--neighbour` option and generates a `NEAREST` file.
 
+**_TODO: diagramme à compléter par l'équipe de MGL804_**
+
 ![IBS Outliers Class Diagram](http://yuml.me/diagram/plain;dir:TB/class/[NEAREST])
+
+
+## 7. Other formats
+
+**_TODO: à compléter par l'équipe de MGL804 (si nécessaire)_**

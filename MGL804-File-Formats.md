@@ -2,20 +2,20 @@
 Describes the file format implemented in Scala for the MGL804 course.
 
 ## 1. Genotype & Variant formats
-TODO
+**_TODO: A compléter par l'équipe de MGL804_**
 
 
 ## 2. Pairwise IBS matrix format
-TODO
+**_TODO: A compléter par l'équipe de MGL804_**
 
 
 ## 3. IBS clustering formats
-TODO
+**_TODO: A compléter par l'équipe de MGL804_**
 
 
 ## 4. MDS analysis formats
-TODO
+**_TODO: A compléter par l'équipe de MGL804_**
 
 
 ## 5. IBS Clustering outliers format
-TODO
+**_TODO: A compléter par l'équipe de MGL804_**
