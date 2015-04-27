@@ -3,7 +3,7 @@
 ## Mise en situation
 Votre cliente, Béatriz, est une bioinformaticienne spécialisée dans l'exécution de logiciels spécialisés en génomique pour étudier les liens de parenté dans des groupes d'individus. Dernièrement elle éprouve des problèmes de performance et de maintenabilité quand elle exécute les fonctions IBS et MDS du logiciel libre [Plink](http://pngu.mgh.harvard.edu/~purcell/plink/), créé par l'Université Harvard, sur de grandes cohortes de patients.
 
-Pour ce TP vous devez comprendre le code source des fonctions IBS (qui sert à trouver le lien de parenté dans un groupe de personnes) et MDS (qui sert à visualiser ces données) avec l'objectif de le migrer sur une plateforme qui permet l'exécution distribué sur plus d'une machine avec la plateforme [Spark](https://spark.apache.org/). Pour ce faire, un dépôt [GitHub](https://github.com/GELOG/adam-ibs) qui contient tous les composants nécessaires vous a été préparé.
+Pour ce TP vous devez comprendre le code source des fonctions IBS (qui sert à trouver le lien de parenté dans un groupe de personnes) et MDS (qui sert à visualiser ces données) avec l'objectif de le migrer sur une plateforme qui permet l'exécution distribué sur plus d'une machine avec la plateforme [Spark](https://spark.apache.org/). Pour ce faire, un dépôt [GitHub](https://github.com/GELOG/adam-ibs) qui contient tous les composants nécessaires vous a été préparé. Voir également le [tutoriel détaillé sur plink](https://github.com/GELOG/adam-ibs/wiki/Plink-IBS-MDS-Tutorial) que vous a été préparé.
 
 
 ## Travail à faire
