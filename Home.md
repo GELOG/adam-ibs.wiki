@@ -21,7 +21,7 @@ Les détails des tâches à faire sont décrites dans des **billets de développ
 ## Calendrier
 Chaque billet de développement est associé à un jalon de remise. La **date de remise** de chaque jalon est définie sur la [section _Milestones_ du dépôt GitHub](https://github.com/GELOG/adam-ibs/milestones).
 
-Waffle qui s'intègre au dépôt GitHub offre également une bonne vue d'ensemble sur les billets de développement: 
+Waffle qui s'intègre au dépôt GitHub offre également une bonne vue d'ensemble sur les billets de développement: https://waffle.io/GELOG/adam-ibs
 
 
 ## Outils utilisés
@@ -46,7 +46,8 @@ Waffle qui s'intègre au dépôt GitHub offre également une bonne vue d'ensembl
   - Mais [**HarooPad**](http://pad.haroopress.com/) est un éditeur bien plus puissant qui permet une prévisualisation _live_ et synchronisation du défilement. Natif pour Win/Linux/OSX. Avec cette méthode, il faut cloner le wiki hors-ligne: `git clone git@github.com:GELOG/adam-ibs.wiki.git`
 
 ### Communications et gestion de projet
-- **Communication instantannée**: [**Gitter.im**](https://gitter.im) sur le canal [**GELOG/adam-ibs**](https://gitter.im/GELOG/adam-ibs). On peut étiquetter une personne dans un message et on reçoit un courriel lorsqu'on a manqué un message. Supporte le markdown. Natif pour Win/Linux/OSX/iPhone/Android.
+- **Communication instantannée**: [**Gitter.im**](https://gitter.im) sur le canal [**GELOG/adam-ibs**](https://gitter.im/GELOG/adam-ibs). 
+  - On peut étiquetter une personne dans un message et on reçoit un courriel lorsqu'on a manqué un message. Supporte le markdown. Natif pour Win/Linux/OSX/iPhone/Android.
 - Rapport de **bogues**: [GitHub Issues](https://github.com/GELOG/adam-ibs/issues). Supporte le Markdown.
 - **Billets de développement**: [GitHub Issues](https://github.com/GELOG/adam-ibs/issues)
 - **Gestion de projets**: [Waffle.io](https://waffle.io/) sur le projet [**GELOG/adam-ibs**](https://waffle.io/GELOG/adam-ibs)
