@@ -13,7 +13,7 @@
 
 
 ## 3. Pairwise IBS matrix format
-- An _IBS Matrix_ is stored in a `Genome` file, which generates 1 line for each potential pair of patients. Thus if there is N patients, there will be N! rows. The columns stores some statistical computations.
+- An _IBS Matrix_ is stored in a `Genome` file, which generates 1 line for each potential pair of patients. Thus if there is N patients, there will be `N(N-1)/2` rows. The columns stores some statistical computations.
 
 ![Pairwise IBS Metrics Class Diagram](http://yuml.me/diagram/plain;dir:LR/class/[Genome Record|FID1: Family ID of individual 1;IID1: Individual ID of individual 1;FID2: Family ID of individual 2;IID2: Individual ID of individual 2;RT: Relationship type given PED file;EZ: Expected IBD sharing given PED file;Z0: P%28IBD=0%29; Z1: P%28IBD=1%29; Z2: P%28IBD=2%29; PI_HAT: Proportion IBD; PHE: Pairwise phenotypic code; DST: IBS distance; PPC: IBS binomial test; RATIO: of HetHet; IBS0; IBS1; IBS2; HOMHOM; HETHET])
 
