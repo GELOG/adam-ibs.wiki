@@ -49,8 +49,8 @@ Waffle qui s'intègre au dépôt GitHub offre également une bonne vue d'ensembl
 - **Communication instantannée**: [**Gitter.im**](https://gitter.im) sur le canal [**GELOG/adam-ibs**](https://gitter.im/GELOG/adam-ibs). 
   - On peut étiquetter une personne dans un message et on reçoit un courriel lorsqu'on a manqué un message. Supporte le markdown. Natif pour Win/Linux/OSX/iPhone/Android.
 - Rapport de **bogues**: [GitHub Issues](https://github.com/GELOG/adam-ibs/issues). Supporte le Markdown.
-- **Billets de développement**: [GitHub Issues](https://github.com/GELOG/adam-ibs/issues)
-- **Gestion de projets**: [Waffle.io](https://waffle.io/) sur le projet [**GELOG/adam-ibs**](https://waffle.io/GELOG/adam-ibs)
+- **Billets de maintenance**: [GitHub Issues](https://github.com/GELOG/adam-ibs/issues)
+- **Gestion de maintenance**: [Waffle.io](https://waffle.io/) sur le projet [**GELOG/adam-ibs**](https://waffle.io/GELOG/adam-ibs)
   - Waffle offre une meilleure vue d'ensemble sur les [GitHub Issues](https://github.com/GELOG/adam-ibs/issues).
   - On peut se loguer avec son compte GitHub.
 
