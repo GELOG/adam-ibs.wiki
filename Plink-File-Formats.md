@@ -3,7 +3,7 @@
 ## 1. Genotype & Variant formats (text mode)
 - A _Data set_ in _text mode_ is divided into 2 files: the [`PED`](http://pngu.mgh.harvard.edu/~purcell/plink/data.shtml#ped) file which describe the **genotypes**, and the [`MAP`](http://pngu.mgh.harvard.edu/~purcell/plink/data.shtml#map) file which describes the genetic **variants**.
 
-![Text Dataset Class Diagram](http://yuml.me/diagram/plain;dir:LR/class/[PED Record|FID: Family ID;IID: Individual ID;Paternal ID;Maternal ID;Sex;Phenotype;Genotype 1 Allele 1;Genotype 1 Allele 2;...;Genotype 1 Allele N;Genotype 1 Allele N],   [MAP Record|Chromosome;Variant Identifier;Genetic Distance;Base-pair position],   [PED Record] *-* [MAP Record])
+![Text Dataset Class Diagram](http://yuml.me/diagram/plain;dir:LR/class/[PED Record|FID: Family ID;IID: Individual ID;Paternal ID;Maternal ID;Sex;Phenotype;Genotype 1 Allele 1;Genotype 1 Allele 2;...;Genotype N Allele 1;Genotype N Allele 2],   [MAP Record|Chromosome;Variant Identifier;Genetic Distance;Base-pair position],   [PED Record] *-* [MAP Record])
 
 
 ## 2. Genotype & Variant formats (binary mode)
