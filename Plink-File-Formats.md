@@ -19,11 +19,11 @@
 
 
 ## 4. IBS clustering formats
-- An _IBS Clustering Analysis_ generates 4 [cluster files](http://pngu.mgh.harvard.edu/~purcell/plink/data.shtml#clst), hereafter referenced as `Cluster 0`, `Cluster 1`, `Cluster 2`, `Cluster 3`. In some cases, an `HH` file is also created.
+- An _IBS Clustering Analysis_ generates 4 [cluster files](http://pngu.mgh.harvard.edu/~purcell/plink/data.shtml#clst), hereafter referenced as `Cluster 0`, [`Cluster 1`, `Cluster 2`, `Cluster 3`](http://pngu.mgh.harvard.edu/~purcell/plink/strat.shtml#cluster). In some cases, an `HH` file is also created.
 
 **_TODO: diagramme à compléter par l'équipe de MGL804_**
 
-![Cluster Class Diagram](http://yuml.me/diagram/plain;dir:TB/class/[Cluster 0], [Cluster 1|FID: Family ID; IID: Individual ID], [Cluster 2], [Cluster 3], [HH])
+![Cluster Class Diagram](http://yuml.me/diagram/plain;dir:TB/class/[Cluster 0], [Cluster 1|CID: Cluster ID;FID1_IID1;...;FIDN_IIDN], [Cluster 2|FID: Family ID;IID: Individual ID;CID: Cluster ID], [Cluster 3|FID: Family ID;IID: Individual ID;...], [HH])
 
 
 ## 5. MDS analysis formats
