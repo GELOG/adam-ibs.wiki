@@ -23,7 +23,7 @@
 
 **_TODO: diagramme à compléter par l'équipe de MGL804_**
 
-![Cluster Class Diagram](http://yuml.me/diagram/plain;dir:TB/class/[Cluster 0], [Cluster 1], [Cluster 2], [Cluster 3], [HH])
+![Cluster Class Diagram](http://yuml.me/diagram/plain;dir:TB/class/[Cluster 0], [Cluster 1|FID: Family ID; IID: Individual ID], [Cluster 2], [Cluster 3], [HH])
 
 
 ## 5. MDS analysis formats
