@@ -45,7 +45,7 @@ Commande pour plink 1.9  : plink --neighbour [n1] [n2] ( pas besoin de specifier
 
 Où : n1 et n2 représentent l'offset des 
 
-![IBS Outliers  Class Diagram](http://yuml.me/diagram/plain;dir:LR/class/[NEAREST], [Nearest|FID: Family ID;IID:            Individual ID;NN: Nearest neighbour level;MIN_DST: IBS distance of nth nearest neighbour;Z: MIN_DST converted to a Z score;FID2: Family ID of the nth nearest neighbour;IID2: Individual ID of the nth nearest neighbour;PROP_DIFF: Proportion of significantly different others])
+![IBS Outliers  Class Diagram](http://yuml.me/diagram/plain;dir:LR/class/[NEAREST|FID: Family ID;IID:            Individual ID;NN: Nearest neighbour level;MIN_DST: IBS distance of nth nearest neighbour;Z: MIN_DST converted to a Z score;FID2: Family ID of the nth nearest neighbour;IID2: Individual ID of the nth nearest neighbour;PROP_DIFF: Proportion of significantly different others])
 
 ## 7. Other formats
 
