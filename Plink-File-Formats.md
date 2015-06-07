@@ -40,8 +40,8 @@
 ## 6. IBS Clustering outliers format
 -  An [_Outlier detection analysis_](http://pngu.mgh.harvard.edu/~purcell/plink/strat.shtml#outlier) is performed with the `--neighbour` option and generates a `NEAREST` file.
 
-Commande pour plink 1.07 : plink --file data --cluster --neighbour [n1] [n2]
-Commande pour plink 1.9  : plink --neighbour [n1] [n2] ( pas besoin de specifier --cluster )
+Commande pour plink 1.07 : plink --file data --cluster --neighbour [`n1`] [`n2`]
+Commande pour plink 1.9  : plink --neighbour [`n1`] [`n2`] ( pas besoin de specifier --cluster )
 
 Où : n1 et n2 représentent l'offset des 
 
