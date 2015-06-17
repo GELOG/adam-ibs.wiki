@@ -25,7 +25,7 @@
 
 **_TODO: diagramme à compléter par l'équipe de MGL804_**
 
-![Cluster Class Diagram](http://yuml.me/diagram/plain;dir:LR/class/[Cluster 0], [Cluster 1|CID: Cluster ID;FID1_IID1;...;FIDN_IIDN], [Cluster 2|FID: Family ID;IID: Individual ID;CID: Cluster ID], [Cluster 3|FID: Family ID;IID: Individual ID;...], [HH])
+![Cluster Class Diagram](http://yuml.me/diagram/plain;dir:LR/class/[Cluster 0], [Cluster 1|CID: Cluster ID;FID1_IID1 : Family ID1_Individual ID1 ;...;...;...;FIDN_IIDM :  : Family ID N_Individual ID M], [Cluster 2|FID: Family ID;IID: Individual ID;CID: Cluster ID], [Cluster 3|FID: Family ID;IID: Individual ID;...], [HH])
 
 
 ## 5. MDS analysis formats
