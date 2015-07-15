@@ -36,7 +36,7 @@
 
 **_TODO: diagramme à compléter par l'équipe de MGL804_**
 
-![MDS Class Diagram](http://yuml.me/diagram/plain;dir:TB/class/[MDS], [MIBS], [MDIST])
+![MDS Class Diagram](http://yuml.me/diagram/plain;dir:TB/class/[MDS|FID: Family ID;IID: Individual; ID SOL: Assigned solution code (from --cluster);C1: Position on first dimension;C2: Position on second dimension;C3: Position on third dimension;C4: Position on fourth dimension], [MIBS], [MDIST])
 
 
 ## 6. IBS Clustering outliers format
