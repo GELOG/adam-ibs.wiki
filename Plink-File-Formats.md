@@ -44,7 +44,7 @@
 ![MDS Class Diagram](http://yuml.me/diagram/plain;dir:LR/class/[MIBS])
 
 
-* La commande `--distance-matrix` génère le fichier `MDIST`: Dans les versions antérieures à v1.00, il n'y a pas les commandes --distance-matrix et --matrix qui génèrent les fichiers plink.mdist et plink.mibs, ce sont des similitudes et non pas distances.
+* La commande `--distance-matrix` génère le fichier `MDIST`: Dans les versions antérieures à v1.00, il n'y a pas les commandes `--distance-matrix` et `--matrix` qui génèrent les fichiers `plink.mdist` et `plink.mibs`, ce sont des similitudes et non pas distances.
 
 ![MDS Class Diagram](http://yuml.me/diagram/plain;dir:LR/class/[MDIST])
 
