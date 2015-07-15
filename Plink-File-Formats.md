@@ -34,11 +34,15 @@
   - `--matrix` generates a `MIBS` file.
   - `--distance-matrix` generates a `MDIST` file.
 
-  - La commande `--mds-plot`génère le fichier `MDS` qui contient les champs ci dessous: 
+  - La commande `--mds-plot` génère le fichier `MDS` qui contient les champs ci dessous: 
 
 ![MDS Class Diagram](http://yuml.me/diagram/plain;dir:LR/class/[MDS|FID: Family ID;IID: Individual; ID SOL: Assigned solution code (from --cluster);C1: Position on first dimension;C2: Position on second dimension;C3: Position on third dimension;C4: Position on fourth dimension])
 
-![MDS Class Diagram](http://yuml.me/diagram/plain;dir:LR/class/[MIBS], [MDIST])
+- La commande `--matrix` génère le fichier `MIBS` qui contient un carré, matrice symétrique des  IBS distances pour toutes les paires d'individus.
+![MDS Class Diagram](http://yuml.me/diagram/plain;dir:LR/class/[MIBS])
+
+- La commande `--distance-matrix` génère le fichier `MDIST`: Dans les versions antérieures à v1.00, il n'y a pas les commandes --distance-matrix et --matrix qui génèrent les fichiers plink.mdist et plink.mibs, ce sont des similitudes et non pas distances.
+![MDS Class Diagram](http://yuml.me/diagram/plain;dir:LR/class/[MDIST])
 
 ## 6. IBS Clustering outliers format
 -  An [_Outlier detection analysis_](http://pngu.mgh.harvard.edu/~purcell/plink/strat.shtml#outlier) is performed with the `--neighbour` option and generates a `NEAREST` file.
