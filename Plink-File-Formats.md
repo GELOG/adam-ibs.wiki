@@ -36,8 +36,9 @@
 
   - La commande `--mds-plot`génère le fichier `MDS` qui contient les champs ci dessous: 
 
-![MDS Class Diagram](http://yuml.me/diagram/plain;dir:LR/class/[MDS|FID: Family ID;IID: Individual; ID SOL: Assigned solution code (from --cluster);C1: Position on first dimension;C2: Position on second dimension;C3: Position on third dimension;C4: Position on fourth dimension], [MIBS], [MDIST])
+![MDS Class Diagram](http://yuml.me/diagram/plain;dir:LR/class/[MDS|FID: Family ID;IID: Individual; ID SOL: Assigned solution code (from --cluster);C1: Position on first dimension;C2: Position on second dimension;C3: Position on third dimension;C4: Position on fourth dimension])
 
+![MDS Class Diagram](http://yuml.me/diagram/plain;dir:LR/class/[MIBS], [MDIST])
 
 ## 6. IBS Clustering outliers format
 -  An [_Outlier detection analysis_](http://pngu.mgh.harvard.edu/~purcell/plink/strat.shtml#outlier) is performed with the `--neighbour` option and generates a `NEAREST` file.
