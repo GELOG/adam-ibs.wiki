@@ -34,7 +34,7 @@
   - `--matrix` generates a `MIBS` file.
   - `--distance-matrix` generates a `MDIST` file.
 
-**_TODO: diagramme à compléter par l'équipe de MGL804_**
+  - La commande `--mds-plot`génère le fichier `MDS` qui contient : 
 
 ![MDS Class Diagram](http://yuml.me/diagram/plain;dir:LR/class/[MDS|FID: Family ID;IID: Individual; ID SOL: Assigned solution code (from --cluster);C1: Position on first dimension;C2: Position on second dimension;C3: Position on third dimension;C4: Position on fourth dimension], [MIBS], [MDIST])
 
