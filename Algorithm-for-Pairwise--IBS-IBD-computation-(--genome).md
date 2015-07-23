@@ -8,6 +8,7 @@
 
  * [Lien vers la documentation de Plink](http://pngu.mgh.harvard.edu/~purcell/plink/strat.shtml#cluster)
  * [Lien vers la documentation de la version 1.9](https://www.cog-genomics.org/plink2/ibd)
+ * [Lien vers la tâche --genome](https://github.com/GELOG/adam-ibs/issues/32)
 
 # Description des champs du fichier .genome
 ***
