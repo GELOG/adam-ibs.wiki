@@ -1,6 +1,6 @@
 # Table des matières: 
 
-1. [Description de la commande](https://github.com/GELOG/adam-ibs/wiki/Algorithm-for-Pairwise--IBS-IBD-computation-(--genome)#description-des-champs-du-fichier-genome)
+1. [Description de la commande --genome](https://github.com/GELOG/adam-ibs/wiki/Algorithm-for-Pairwise--IBS-IBD-computation-(--genome)#description-des-champs-du-fichier-genome)
 
 2. [Description des champs](https://github.com/GELOG/adam-ibs/wiki/Algorithm-for-Pairwise--IBS-IBD-computation-(--genome)#description-des-champs-du-fichier-genome)
 
