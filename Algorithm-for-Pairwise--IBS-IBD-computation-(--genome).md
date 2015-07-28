@@ -1,3 +1,15 @@
+# Table des matières: 
+
+1. [Description de la commande](https://github.com/GELOG/adam-ibs/wiki/Algorithm-for-Pairwise--IBS-IBD-computation-(--genome)#description-des-champs-du-fichier-genome)
+
+2. [Description des champs](https://github.com/GELOG/adam-ibs/wiki/Algorithm-for-Pairwise--IBS-IBD-computation-(--genome)#description-des-champs-du-fichier-genome)
+
+3. [Correspondance avec le modèle de donnée ADAM](https://github.com/GELOG/adam-ibs/wiki/Algorithm-for-Pairwise--IBS-IBD-computation-(--genome)#correspondance-avec-le-modèle-de-donnée-créer)
+
+4. [Algorithmes](https://github.com/GELOG/adam-ibs/wiki/Algorithm-for-Pairwise--IBS-IBD-computation-(--genome)#algorithme-de-la-commande---genome)
+
+
+
 # Description de la commande: --genome 
 ***
 
@@ -33,6 +45,7 @@ Chaque champs du fichier .genome est décrit succinctement ci-dessous, plus de d
 # Correspondance avec le modèle de donnée créer
 ***
 
+![Modèle de donnée](https://raw.githubusercontent.com/GELOG/adam-ibs/089d81945bbdd946801390069aa8996e2734f519/WIKI/img/Plink_to_ADAM_Format_Mapping_v10.jpeg)
 
 
 # Algorithme de la commande --genome
