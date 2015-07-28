@@ -21,11 +21,9 @@
 
 
 ## 4. IBS clustering formats
-- An _IBS Clustering Analysis_ generates 4 [cluster files](http://pngu.mgh.harvard.edu/~purcell/plink/data.shtml#clst), hereafter referenced as `Cluster 0`, [`Cluster 1`, `Cluster 2`, `Cluster 3`](http://pngu.mgh.harvard.edu/~purcell/plink/strat.shtml#cluster). In some cases, an `HH` file is also created.
+- An _IBS Clustering Analysis_ generates 3 [cluster files](http://pngu.mgh.harvard.edu/~purcell/plink/data.shtml#clst), hereafter referenced as [`Cluster 1`, `Cluster 2`, `Cluster 3`](http://pngu.mgh.harvard.edu/~purcell/plink/strat.shtml#cluster). In some cases.
 
-**_TODO: diagramme à compléter par l'équipe de MGL804_**
-
-![Cluster Class Diagram](http://yuml.me/diagram/plain;dir:LR/class/[Cluster 0], [Cluster 1|CID: Cluster ID;FID1_IID1 : Family ID1_Individual ID1 ;...;...;...;FIDN_IIDM :  : Family ID N_Individual ID M], [Cluster 2|FID: Family ID;IID: Individual ID;CID: Cluster ID], [Cluster 3|FID: Family ID;IID: Individual ID;...], [HH])
+![Cluster Class Diagram](http://yuml.me/diagram/plain;dir:LR/class/ [Cluster 1|CID: Cluster ID;FID1_IID1 : Family ID1_Individual ID1 ;...;...;...;FIDN_IIDM :  : Family ID N_Individual ID M], [Cluster 2|FID: Family ID;IID: Individual ID;CID: Cluster ID], [Cluster 3|FID: Family ID;IID: Individual ID;...])
 
 
 ## 5. MDS analysis formats
