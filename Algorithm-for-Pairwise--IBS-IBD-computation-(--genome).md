@@ -1,16 +1,16 @@
 # Table des matières: 
 
-1. [Description de la commande --genome](https://github.com/GELOG/adam-ibs/wiki/Algorithm-for-Pairwise--IBS-IBD-computation-(--genome)#description-des-champs-du-fichier-genome)
+### 1. [Description de la commande --genome](https://github.com/GELOG/adam-ibs/wiki/Algorithm-for-Pairwise--IBS-IBD-computation-(--genome)#description-des-champs-du-fichier-genome)
 
-2. [Description des champs](https://github.com/GELOG/adam-ibs/wiki/Algorithm-for-Pairwise--IBS-IBD-computation-(--genome)#description-des-champs-du-fichier-genome)
+### 2. [Description des champs](https://github.com/GELOG/adam-ibs/wiki/Algorithm-for-Pairwise--IBS-IBD-computation-(--genome)#description-des-champs-du-fichier-genome)
 
-3. [Correspondance avec le modèle de donnée ADAM](https://github.com/GELOG/adam-ibs/wiki/Algorithm-for-Pairwise--IBS-IBD-computation-(--genome)#correspondance-avec-le-modèle-de-donnée-créer)
+### 3. [Correspondance avec le modèle de donnée ADAM](https://github.com/GELOG/adam-ibs/wiki/Algorithm-for-Pairwise--IBS-IBD-computation-(--genome)#correspondance-avec-le-modèle-de-donnée-créer)
 
-4. [Algorithmes](https://github.com/GELOG/adam-ibs/wiki/Algorithm-for-Pairwise--IBS-IBD-computation-(--genome)#algorithme-de-la-commande---genome)
+### 4. [Algorithmes](https://github.com/GELOG/adam-ibs/wiki/Algorithm-for-Pairwise--IBS-IBD-computation-(--genome)#algorithme-de-la-commande---genome)
 
 
 
-# Description de la commande: --genome 
+# 1. Description de la commande: --genome 
 ***
 
 * **Description:** Calcule la distance IBS/IBD entre les individus (permet de trouver les liens de parenté). 
@@ -22,7 +22,7 @@
  * [Lien vers la documentation de la version 1.9](https://www.cog-genomics.org/plink2/ibd)
  * [Lien vers la tâche --genome](https://github.com/GELOG/adam-ibs/issues/32)
 
-# Description des champs du fichier .genome
+# 2. Description des champs du fichier .genome
 ***
 
 Chaque champs du fichier .genome est décrit succinctement ci-dessous, plus de détails seront fournis pour chacun des champs dans la section suivante.  
@@ -42,13 +42,13 @@ Chaque champs du fichier .genome est décrit succinctement ci-dessous, plus de d
 * PPC:   IBS binomial test
 * RATIO	HETHET:   IBS0 SNP ratio (expected value 2)
 
-# Correspondance avec le modèle de donnée créer
+# 3. Correspondance avec le modèle de donnée créer
 ***
 
 ![Modèle de donnée](https://raw.githubusercontent.com/GELOG/adam-ibs/089d81945bbdd946801390069aa8996e2734f519/WIKI/img/Plink_to_ADAM_Format_Mapping_v10.jpeg)
 
 
-# Algorithme de la commande --genome
+# 4. Algorithme de la commande --genome
 ***
 
 Les 4 premiers champs (FID1, IID1, FID2 et IID2) sont récupérés de la classe Individual qui possède l'ensemble des informations par rapport à un individu (l'id de sa famille, son propre id, son génome etc.)
